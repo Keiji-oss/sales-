@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>提案ナレッジ ─ 事例・提案書ライブラリ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <span class="brand-mark">SP</span>
+        <div>
+          <div class="brand-title">提案ナレッジ</div>
+          <div class="brand-sub">事例・提案書ライブラリ <span class="mock-badge">MOCK</span></div>
+        </div>
+      </div>
+      <div class="header-meta" id="header-meta"></div>
+    </div>
+  </header>
+
+  <!-- セールス相談パネル -->
+  <section class="consult">
+    <div class="wrap">
+      <h1 class="consult-title">セールスの相談から、似た事例とおすすめ提案を探す</h1>
+      <p class="consult-lead">商談の状況・お客様の課題を書くと、近い事例とおすすめの提案内容をまとめて表示します。</p>
+      <div class="consult-box">
+        <textarea id="consult-input" rows="3"
+          placeholder="例）多店舗展開している会社で、店長ごとに業績がバラついていて標準化したい。社長に判断が集中していて現場で決められない…"></textarea>
+        <div class="consult-actions">
+          <div class="chips" id="example-chips"></div>
+          <button class="btn btn-primary" id="consult-btn">相談する</button>
+        </div>
+      </div>
+      <div id="recommend" class="recommend hidden"></div>
+    </div>
+  </section>
+
+  <!-- ライブラリ本体 -->
+  <main class="wrap library">
+    <div class="library-toolbar">
+      <h2 class="section-title">ライブラリ</h2>
+      <input type="search" id="search-input" class="search" placeholder="キーワードで検索（タイトル・タグ・お客様）" />
+    </div>
+
+    <div class="tag-filter" id="tag-filter"></div>
+
+    <div class="grid" id="card-grid"></div>
+    <p class="empty hidden" id="empty-state">該当する事例・提案書がありません。</p>
+  </main>
+
+  <!-- 詳細モーダル -->
+  <div class="modal-overlay hidden" id="modal-overlay">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modal-close" aria-label="閉じる">×</button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">提案ナレッジ（モック）・ 事例を追加するには <code>assets/data.js</code> に1件追記してください。</div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
