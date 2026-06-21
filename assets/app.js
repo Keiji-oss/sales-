@@ -209,10 +209,10 @@
 
   /* ---------- 相談の例（クリックで入力） ---------- */
   const EXAMPLES = [
-    "多店舗で店長ごとに業績がバラつく。標準化したい",
+    "FCの新規開校で営業に型がなく、歩留まりがバラつく",
     "社長に判断が集中していて現場で決められない",
     "M&Aで急拡大したが勝ちパターンが言語化できていない",
-    "管理職が指示待ち。自走するマネージャーを育てたい",
+    "会議体はあるが中身が伴わず、中間層が育たない",
   ];
   els.exampleChips.innerHTML = EXAMPLES.map((e) => `<button class="chip">${esc(e)}</button>`).join("");
   els.exampleChips.querySelectorAll(".chip").forEach((c) =>
