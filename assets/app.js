@@ -73,7 +73,7 @@
     return `
       <article class="card" data-id="${c.id}">
         <div class="card-top">
-          ${c.sample ? '<span class="sample-badge">サンプル(参考)</span>' : '<span class="sample-badge" style="color:var(--good);border-color:var(--good)">実提案</span>'}
+          ${c.sample ? '<span class="sample-badge">サンプル(参考)</span>' : '<span class="sample-badge badge-real">実提案</span>'}
           <span class="card-date">${esc(c.date)}</span>
         </div>
         <h3 class="card-title">${esc(c.title)}</h3>
